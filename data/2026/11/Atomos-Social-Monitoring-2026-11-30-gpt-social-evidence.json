@@ -1,0 +1,31 @@
+{
+  "report_date": "2026-11-30",
+  "generated_at_pkt": "",
+  "research_as_of_pkt": "",
+  "status": "complete",
+  "headline": "Atomos Brand Monitoring Report for November 30, 2026",
+  "today_findings": [],
+  "retail_observations": [],
+  "unverified_leads": [],
+  "older_leads": [],
+  "historical_findings": [],
+  "historical_retail": [],
+  "report_period_start": "",
+  "report_period_end": "",
+  "coverage": [
+    {
+      "platform": "Website",
+      "summary": "Official announcements and investor presentations from Atomos Ltd.",
+      "checked": true
+    },
+    {
+      "platform": "Website",
+      "summary": "CEO address detailing financial performance for FY26.",
+      "checked": true
+    }
+  ],
+  "visibility_gaps": [
+    "GPT retail/product sources are treated as unverified leads, not new verified social mentions."
+  ],
+  "methodology": "The monitoring focused on official Atomos Ltd announcements and investor presentations from November 2026, as well as the CEO's address at the Annual General Meeting."
+}

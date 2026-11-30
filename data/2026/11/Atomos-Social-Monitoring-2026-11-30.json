@@ -1,7 +1,7 @@
 {
   "report_date": "2026-11-30",
-  "generated_at_pkt": "2026-11-30 02:32 PKT",
-  "research_as_of_pkt": "2026-11-30 02:32 PKT",
+  "generated_at_pkt": "2026-11-30 05:05 PKT",
+  "research_as_of_pkt": "2026-11-30 05:05 PKT",
   "status": "PARTIAL DAY | original-source research remains time-limited until midnight PKT",
   "headline": "0 date-verified Atomos post/article finding(s) and 0 dated retail observation(s) on 2026-11-30. Earlier dates are excluded; inaccessible networks cannot be claimed fully monitored.",
   "today_findings": [],
@@ -349,32 +349,17 @@
     },
     {
       "platform": "Website",
-      "summary": "Official announcements and investor presentations from Atomos Ltd.",
-      "checked": true
-    },
-    {
-      "platform": "Website",
-      "summary": "CEO address detailing financial performance for FY26.",
+      "summary": "Atomos announced the Shinobi GO, a compact 5-inch HDR monitor designed for content creators and photographers, offering professional monitoring features at an affordable price.",
       "checked": true
     },
     {
       "platform": "DPReview",
-      "summary": "DPReview has covered several firmware updates and compatibility enhancements for Atomos products, including the Shinobi II monitor and Nikon Z8 camera.",
+      "summary": "An article detailing the expanded touch-to-focus feature of the Atomos Shinobi II monitor.",
       "checked": true
     },
     {
-      "platform": "Blackmagic Design",
-      "summary": "Blackmagic Design released the ATEM Switchers 11.0.1 SDK, offering developer support for updating hardware control and software interfaces for ATEM production switchers.",
-      "checked": true
-    },
-    {
-      "platform": "news",
-      "summary": "Announcement of Atomos' participation in Amazon's Black Friday sale in Japan.",
-      "checked": true
-    },
-    {
-      "platform": "website",
-      "summary": "Release of Atomos firmware update AtomOS 11.16.00.",
+      "platform": "YouTube",
+      "summary": "A tutorial video on pairing Atomos devices with the ATOMOSphere workspace.",
       "checked": true
     }
   ],
@@ -390,7 +375,8 @@
     "GDELT free news index: HTTP 429",
     "Public indexes do not expose all posts and comments; private/login-only content is not collected.",
     "No result does not establish no brand activity on a platform.",
-    "GPT retail/product sources are treated as unverified leads, not new verified social mentions."
+    "GPT retail/product sources are treated as unverified leads, not new verified social mentions.",
+    "editorial research unavailable; API attempt guarded against repeat billing."
   ],
-  "methodology": "Python collector: 56 public search query attempts, 19 original-page attempts, 0 attributable image thumbnails; YouTube Data API when connected, no Reddit OAuth. New verified posts require original source dates and direct Atomos text. | Optional one-request GPT web-search supplement, original-URL checks and cached evidence. | Optional one-request GPT web-search supplement, original-URL checks and cached evidence. | Optional one-request GPT web-search supplement, original-URL checks and cached evidence."
+  "methodology": "Python collector: 56 public search query attempts, 19 original-page attempts, 0 attributable image thumbnails; YouTube Data API when connected, no Reddit OAuth. New verified posts require original source dates and direct Atomos text. | Optional one-request GPT web-search supplement, original-URL checks and cached evidence. | Optional one-request GPT web-search supplement, original-URL checks and cached evidence."
 }

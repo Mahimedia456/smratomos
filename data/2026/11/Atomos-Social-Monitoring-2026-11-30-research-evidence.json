@@ -571,11 +571,10 @@
     ],
     "counts": {
       "YouTube.api_searches": 1,
-      "Facebook.wrong_source_domain": 40,
+      "Facebook.irrelevant_index_hits": 15,
       "Facebook.successful_queries": 7,
       "Facebook.brave_not_configured": 7,
       "Facebook.fallback_attempts": 1,
-      "Facebook.irrelevant_index_hits": 5,
       "Facebook.fallback_candidates": 5,
       "Facebook.queries": 7,
       "Instagram.wrong_source_domain": 50,
@@ -617,6 +616,7 @@
       "Retailers.brave_not_configured": 6,
       "Retailers.fallback_attempts": 1,
       "Retailers.queries": 6,
+      "Facebook.wrong_source_domain": 30,
       "Industry articles.brave_not_configured": 5,
       "Industry articles.fallback_attempts": 1,
       "Reddit.candidates": 7,
@@ -666,15 +666,9 @@
       },
       {
         "scope": "editorial",
-        "status": "completed",
-        "api_calls": 1,
-        "search_events": 1,
-        "merged": {
-          "today_findings": 0,
-          "unverified_leads": 1,
-          "older_leads": 0,
-          "retail_observations": 0
-        }
+        "status": "failed",
+        "api_calls": "attempted",
+        "reason": "Expecting value: line 1 column 1 (char 0)"
       }
     ]
   },

@@ -12,12 +12,12 @@
         "ttl_30m_tokens": 0
       }
     },
-    "output_tokens": 779,
+    "output_tokens": 623,
     "output_tokens_details": {
       "reasoning_tokens": 0
     },
-    "total_tokens": 10778
+    "total_tokens": 10622
   },
-  "response_id": "resp_0610db97637dbe99006b0c9a1514ac87d2b87e83dc5701bdf0",
+  "response_id": "resp_0d9ce72340a91c6c006b0cbe021c3887d2801d93c07fa32070",
   "pricing": "OpenAI account usage dashboard; dollar cap not guaranteed"
 }

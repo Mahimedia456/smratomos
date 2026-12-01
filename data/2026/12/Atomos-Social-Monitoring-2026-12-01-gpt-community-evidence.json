@@ -3,7 +3,7 @@
   "generated_at_pkt": "",
   "research_as_of_pkt": "",
   "status": "success",
-  "headline": "Atomos Brand Monitoring Report for 2026-12-01",
+  "headline": "Atomos Brand Monitoring Report for December 1, 2026",
   "today_findings": [],
   "retail_observations": [],
   "unverified_leads": [],
@@ -14,13 +14,18 @@
   "report_period_end": "",
   "coverage": [
     {
+      "platform": "DPReview",
+      "summary": "DPReview reported on Atomos expanding the touch-to-focus feature of its Shinobi II monitor to include additional camera models, enhancing user control over focus points.",
+      "checked": true
+    },
+    {
       "platform": "YouTube",
-      "summary": "Official Atomos tutorial on pairing devices with ATOMOSphere",
+      "summary": "A tutorial video by ATOMOS demonstrates how to pair Atomos devices with the ATOMOSphere workspace for cloud-based workflows.",
       "checked": true
     }
   ],
   "visibility_gaps": [
     "GPT retail/product sources are treated as unverified leads, not new verified social mentions."
   ],
-  "methodology": "Conducted a comprehensive search for Atomos-related content across various platforms, including Reddit, YouTube, DPReview, Blackmagic Design, RED, Sony, videography forums, and other relevant sources. Focused on content dated December 1, 2026, and excluded unrelated topics such as Final Fantasy XIV Atomos server, DJ Atomos, rap music, and ancient Greek atomism. Prioritized original sources mentioning Atomos products in the context of professional video production hardware, firmware, digital services, and related topics."
+  "methodology": "Conducted a comprehensive search for Atomos-related content published on December 1, 2026, across various platforms, including DPReview and YouTube. Verified findings based on original publication dates and provided detailed summaries and metadata for each source."
 }

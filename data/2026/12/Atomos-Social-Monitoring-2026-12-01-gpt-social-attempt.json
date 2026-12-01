@@ -1,5 +1,6 @@
 {
-  "status": "failed",
+  "status": "completed",
   "scope": "social",
-  "error": "Expecting ',' delimiter: line 1 column 16438 (char 16437)"
+  "api_calls": 1,
+  "web_search_events": 1
 }

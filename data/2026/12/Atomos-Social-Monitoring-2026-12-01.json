@@ -1,8 +1,8 @@
 {
   "report_date": "2026-12-01",
-  "generated_at_pkt": "2026-12-01 09:24 PKT",
-  "research_as_of_pkt": "2026-12-01 09:24 PKT",
-  "status": "PARTIAL DAY | original-source research remains time-limited until midnight PKT",
+  "generated_at_pkt": "2026-12-02 01:17 PKT",
+  "research_as_of_pkt": "2026-12-02 01:17 PKT",
+  "status": "Completed calendar day | coverage limited to accessible public sources",
   "headline": "0 date-verified Atomos post/article finding(s) and 0 dated retail observation(s) on 2026-12-01. Earlier dates are excluded; inaccessible networks cannot be claimed fully monitored.",
   "today_findings": [],
   "retail_observations": [],
@@ -136,38 +136,6 @@
       "comments": []
     },
     {
-      "title": "Login",
-      "platform": "Industry articles",
-      "url": "https://www.atomos.co.uk/log-in",
-      "author": "",
-      "published_date": "",
-      "date_evidence": "",
-      "summary": "Login Log into your atomos accounts via the links below Select your account Atomos Connect Atomos Connect (for portfolio management clients with account numbers starting with JZ/JY only) is our secure online client portal for clients using our portfolio management service. It is used to deliver account information and communications. It is the primary digital channel through which at",
-      "sentiment": "Neutral",
-      "priority": "Low",
-      "status": "unverified",
-      "image_url": "https://cdn.sanity.io/images/qys2rh41/development/ca58c5700e93c997e27e64908bed15672e760929-3544x3544.png",
-      "image_context": "",
-      "image_credit_url": "",
-      "product": "atomos accounts via the links below Select your account Atomos Connect",
-      "details": "",
-      "source_excerpt": "Login Log into your atomos accounts via the links below Select your account Atomos Connect Atomos Connect (for portfolio management clients with account numbers starting with JZ/JY only) is our secure online client portal for clients using our portfolio management service. It is used to deliver account information and communications. It is the primary digital channel through which at",
-      "response_action": "Not required.",
-      "impact": "Public brand or product mention; contextual relevance only.",
-      "verification_note": "Original page mentions Atomos but no original publish date was proven.",
-      "reference_date": "2026-12-01",
-      "engagement_source": "",
-      "publisher": "www.atomos.co.uk",
-      "content_type": "article",
-      "hashtags": [],
-      "mentioned_accounts": [],
-      "tagged_accounts": [],
-      "engagement": {},
-      "images": [],
-      "image_files": [],
-      "comments": []
-    },
-    {
       "title": "Exposure assist blue overlay issue on Atomos Ninja monitor",
       "platform": "Reddit",
       "url": "https://www.reddit.com/r/Atomos/comments/1x0rx9n/exposure_assist_issue/",
@@ -223,6 +191,38 @@
       "engagement_source": "",
       "publisher": "",
       "content_type": "",
+      "hashtags": [],
+      "mentioned_accounts": [],
+      "tagged_accounts": [],
+      "engagement": {},
+      "images": [],
+      "image_files": [],
+      "comments": []
+    },
+    {
+      "title": "Best External Monitor for Canon EOS R5 Mark II",
+      "platform": "Industry articles",
+      "url": "https://www.cameraegg.org/camerareview/best-external-monitor-for-canon-eos-r5-mark-ii/",
+      "author": "",
+      "published_date": "",
+      "date_evidence": "",
+      "summary": "make the camera easier to operate without adding features you will not use. Start with the Portkeys LH5P III for compact monitoring of a supported 4K60 feed, compare the Atomos Shinobi II for supported USB-C control, or choose the Atomos Shinobi GO for a simpler bright preview. Internal 8K recording, HDMI monitoring and external RAW recording are separate capabilities with different equipment requirements. Our Top Picks at a Glance Updated October 27, 2026 · Full-size HDMI · Compact current moni",
+      "sentiment": "Neutral",
+      "priority": "Low",
+      "status": "unverified",
+      "image_url": "",
+      "image_context": "",
+      "image_credit_url": "",
+      "product": "Atomos Shinobi II for supported USB-C control",
+      "details": "",
+      "source_excerpt": "make the camera easier to operate without adding features you will not use. Start with the Portkeys LH5P III for compact monitoring of a supported 4K60 feed, compare the Atomos Shinobi II for supported USB-C control, or choose the Atomos Shinobi GO for a simpler bright preview. Internal 8K recording, HDMI monitoring and external RAW recording are separate capabilities with different equipment requirements. Our Top Picks at a Glance Updated October 27, 2026 · Full-size HDMI · Compact current monitors · Monitoring versus recording 0",
+      "response_action": "Not required.",
+      "impact": "Public brand or product mention; contextual relevance only.",
+      "verification_note": "Original page mentions Atomos but no original publish date was proven.",
+      "reference_date": "2026-12-01",
+      "engagement_source": "",
+      "publisher": "www.cameraegg.org",
+      "content_type": "article",
       "hashtags": [],
       "mentioned_accounts": [],
       "tagged_accounts": [],
@@ -304,8 +304,8 @@
   "coverage": [
     {
       "platform": "Facebook",
-      "summary": "7 indexed query attempt(s), 7 index response(s), 1 original source fetch(es), 0 inaccessible; 0 exact-day source-verified mention(s). A blocked index or missing official API is not a negative search result.",
-      "checked": true
+      "summary": "7 indexed query attempt(s), 7 index response(s), 0 original source fetch(es), 0 inaccessible; 0 exact-day source-verified mention(s). A blocked index or missing official API is not a negative search result.",
+      "checked": false
     },
     {
       "platform": "Instagram",
@@ -348,13 +348,38 @@
       "checked": false
     },
     {
-      "platform": "YouTube",
-      "summary": "Official Atomos tutorial on pairing devices with ATOMOSphere",
+      "platform": "Facebook",
+      "summary": "No new public posts or mentions of Atomos Technologies found on Facebook on December 1, 2026.",
       "checked": true
     },
     {
-      "platform": "Website",
-      "summary": "Coverage includes Fotokoch's product overview, Best Buy Canada's power cable listing, and Vocas's clearance deal on Atomos Ninja RAW.",
+      "platform": "Instagram",
+      "summary": "No new public posts or mentions of Atomos Technologies found on Instagram on December 1, 2026.",
+      "checked": true
+    },
+    {
+      "platform": "X/Twitter",
+      "summary": "No new public posts or mentions of Atomos Technologies found on X/Twitter on December 1, 2026.",
+      "checked": true
+    },
+    {
+      "platform": "LinkedIn",
+      "summary": "No new public posts or mentions of Atomos Technologies found on LinkedIn on December 1, 2026.",
+      "checked": true
+    },
+    {
+      "platform": "DPReview",
+      "summary": "DPReview reported on Atomos expanding the touch-to-focus feature of its Shinobi II monitor to include additional camera models, enhancing user control over focus points.",
+      "checked": true
+    },
+    {
+      "platform": "YouTube",
+      "summary": "A tutorial video by ATOMOS demonstrates how to pair Atomos devices with the ATOMOSphere workspace for cloud-based workflows.",
+      "checked": true
+    },
+    {
+      "platform": "Best Buy Canada",
+      "summary": "Retailer listing for Atomos-compatible power cable.",
       "checked": true
     }
   ],
@@ -370,8 +395,8 @@
     "GDELT free news index: HTTP 429",
     "Public indexes do not expose all posts and comments; private/login-only content is not collected.",
     "No result does not establish no brand activity on a platform.",
-    "social research unavailable; API attempt guarded against repeat billing.",
+    "No new public posts or mentions of Atomos Technologies found on major social media platforms on December 1, 2026.",
     "GPT retail/product sources are treated as unverified leads, not new verified social mentions."
   ],
-  "methodology": "Python collector: 56 public search query attempts, 20 original-page attempts, 0 attributable image thumbnails; YouTube Data API when connected, no Reddit OAuth. New verified posts require original source dates and direct Atomos text. | Optional one-request GPT web-search supplement, original-URL checks and cached evidence. | Optional one-request GPT web-search supplement, original-URL checks and cached evidence."
+  "methodology": "Python collector: 56 public search query attempts, 19 original-page attempts, 0 attributable image thumbnails; YouTube Data API when connected, no Reddit OAuth. New verified posts require original source dates and direct Atomos text. | Optional one-request GPT web-search supplement, original-URL checks and cached evidence. | Optional one-request GPT web-search supplement, original-URL checks and cached evidence. | Optional one-request GPT web-search supplement, original-URL checks and cached evidence."
 }

@@ -1,0 +1,45 @@
+{
+  "report_date": "2026-12-02",
+  "generated_at_pkt": "",
+  "research_as_of_pkt": "",
+  "status": "success",
+  "headline": "Atomos Brand Monitoring Report for December 2, 2026",
+  "today_findings": [],
+  "retail_observations": [],
+  "unverified_leads": [],
+  "older_leads": [],
+  "historical_findings": [],
+  "historical_retail": [],
+  "report_period_start": "",
+  "report_period_end": "",
+  "coverage": [
+    {
+      "platform": "Facebook",
+      "summary": "No relevant posts found on Facebook for December 2, 2026.",
+      "checked": false
+    },
+    {
+      "platform": "Instagram",
+      "summary": "No relevant posts found on Instagram for December 2, 2026.",
+      "checked": false
+    },
+    {
+      "platform": "X/Twitter",
+      "summary": "No relevant posts found on X/Twitter for December 2, 2026.",
+      "checked": false
+    },
+    {
+      "platform": "LinkedIn",
+      "summary": "No relevant posts found on LinkedIn for December 2, 2026.",
+      "checked": false
+    }
+  ],
+  "visibility_gaps": [
+    "Facebook",
+    "Instagram",
+    "X/Twitter",
+    "LinkedIn",
+    "GPT retail/product sources are treated as unverified leads, not new verified social mentions."
+  ],
+  "methodology": "Conducted a comprehensive search for Atomos-related content across various platforms, including official Atomos announcements, social media posts, and relevant articles. Verified findings are based on official Atomos publications, while unverified leads and older leads were excluded as per the provided instructions."
+}

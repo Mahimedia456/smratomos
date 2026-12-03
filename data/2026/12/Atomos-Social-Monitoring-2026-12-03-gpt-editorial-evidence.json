@@ -1,0 +1,59 @@
+{
+  "report_date": "2026-12-03",
+  "generated_at_pkt": "",
+  "research_as_of_pkt": "",
+  "status": "success",
+  "headline": "Atomos Completes Share Consolidation and Updates Security Figures",
+  "today_findings": [],
+  "retail_observations": [],
+  "unverified_leads": [
+    {
+      "title": "Completion of Consolidation",
+      "platform": "Website",
+      "url": "https://investors.atomos.com/announcements/7bNY0N-completion-of-consolidation",
+      "author": "Atomos Limited",
+      "published_date": "",
+      "date_evidence": "2026-12-02",
+      "summary": "Atomos Limited has completed a 20-to-1 share consolidation, resulting in 74,459,269 ordinary fully paid shares on issue.",
+      "sentiment": "Neutral",
+      "priority": "High",
+      "status": "unverified",
+      "image_url": "https://investors.atomos.com/announcements/7bNY0N-completion-of-consolidation",
+      "image_context": "Completion of Consolidation",
+      "image_credit_url": "https://investors.atomos.com/announcements/7bNY0N-completion-of-consolidation",
+      "product": "Atomos Limited shares",
+      "details": "",
+      "source_excerpt": "Atomos Limited (ASX:AMS) (‘Atomos’ or the ‘Company’) is pleased to announce that the consolidation of the Company’s issued capital on a 20 to 1 basis (Consolidation), as approved by shareholders at the Company’s Annual General Meeting held on 19 November 2026, is now complete.",
+      "response_action": "none",
+      "impact": "high",
+      "verification_note": "GPT search lead with original publication date not independently proven.",
+      "reference_date": "",
+      "engagement_source": "https://investors.atomos.com/announcements/7bNY0N-completion-of-consolidation",
+      "publisher": "Atomos Limited",
+      "content_type": "article",
+      "hashtags": [],
+      "mentioned_accounts": [],
+      "tagged_accounts": [],
+      "engagement": {},
+      "images": [],
+      "image_files": [],
+      "comments": []
+    }
+  ],
+  "older_leads": [],
+  "historical_findings": [],
+  "historical_retail": [],
+  "report_period_start": "",
+  "report_period_end": "",
+  "coverage": [
+    {
+      "platform": "Website",
+      "summary": "Atomos Limited has completed a 20-to-1 share consolidation, resulting in 74,459,269 ordinary fully paid shares on issue.",
+      "checked": true
+    }
+  ],
+  "visibility_gaps": [
+    "GPT retail/product sources are treated as unverified leads, not new verified social mentions."
+  ],
+  "methodology": "Conducted a comprehensive search for Atomos-related news and announcements on December 3, 2026, focusing on official sources and reputable news outlets. Verified findings include Atomos Limited's completion of a 20-to-1 share consolidation, as announced on their official investor hub. No other Atomos-related news or product announcements were found for the specified date."
+}

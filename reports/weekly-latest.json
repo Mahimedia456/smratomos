@@ -1,32 +1,31 @@
 {
   "period": "weekly",
-  "start": "2026-11-24",
-  "end": "2026-11-30",
-  "path": "reports/2026/11/Atomos-Social-Monitoring-Weekly-2026-11-24_to_2026-11-30.pdf",
-  "snapshots": 7,
+  "start": "2026-12-01",
+  "end": "2026-12-07",
+  "path": "reports/2026/12/Atomos-Social-Monitoring-Weekly-2026-12-01_to_2026-12-07.pdf",
+  "snapshots": 6,
   "archived_findings": 0,
-  "dated_findings": 2,
-  "unverified_leads": 33,
+  "dated_findings": 1,
+  "unverified_leads": 9,
   "platform_counts": {
     "Facebook": 0,
     "Instagram": 0,
     "X / Twitter": 0,
     "LinkedIn": 0,
     "Reddit": 0,
-    "YouTube": 2,
+    "YouTube": 1,
     "Camera Forums": 0,
     "Google / News / Articles": 0,
     "Retailers": 0
   },
   "sentiment_counts": {
-    "Neutral": 2
+    "Question": 1
   },
   "observed_product_labels": {
-    "Atomos Ninja V": 1,
-    "Atomos AtomFLEX Micro-to-Full HDMI Cable:": 1
+    "Atomos Shinobi II 5": 1
   },
   "record_type_counts": {
-    "video": 2
+    "video": 1
   },
   "platform_discovery_leads": {
     "Facebook": 0,
@@ -36,17 +35,17 @@
     "Reddit": 0,
     "YouTube": 0,
     "Camera Forums": 0,
-    "Google / News / Articles": 24,
-    "Retailers": 2
+    "Google / News / Articles": 6,
+    "Retailers": 0
   },
-  "unique_social_url_groups": 2,
+  "unique_social_url_groups": 1,
   "linked_reply_excerpts": 0,
-  "daily_coverage_percent": 100.0,
+  "daily_coverage_percent": 85.7,
   "source_media": {
-    "embedded_verified": 2,
-    "linked_verified": 2,
+    "embedded_verified": 1,
+    "linked_verified": 1,
     "embedded_leads": 0,
-    "linked_leads": 8,
+    "linked_leads": 5,
     "missing_media_verified": 0
   },
   "retail_observations_count": 0,
@@ -120,7 +119,7 @@
     [
       "YouTube",
       0,
-      2,
+      1,
       0,
       0,
       0,
@@ -214,11 +213,11 @@
     ],
     [
       "YouTube",
-      2,
+      1,
       0,
-      2,
-      2,
-      2,
+      1,
+      1,
+      1,
       0
     ],
     [
@@ -233,17 +232,17 @@
     [
       "Google / News / Articles",
       0,
-      24,
-      24,
+      6,
+      6,
       0,
       0,
-      1
+      0
     ],
     [
       "Retailers",
       0,
-      2,
-      2,
+      0,
+      0,
       0,
       0,
       0
@@ -255,19 +254,19 @@
       [
         [
           "Dated sources",
-          2
+          1
         ],
         [
           "Pending leads",
-          33
+          9
         ],
         [
           "Unique source URLs",
-          30
+          9
         ],
         [
           "Days captured",
-          "7/7"
+          "6/7"
         ]
       ]
     ],
@@ -305,11 +304,11 @@
         ],
         [
           "Neutral",
-          2
+          0
         ],
         [
           "Questions",
-          0
+          1
         ]
       ]
     ],
@@ -322,7 +321,7 @@
         ],
         [
           "Videos",
-          2
+          1
         ],
         [
           "Reels",
@@ -351,7 +350,7 @@
         ],
         [
           "Cached images",
-          2
+          1
         ]
       ]
     ],
@@ -377,27 +376,6 @@
       ]
     ],
     [
-      "UNVERIFIED REFERENCE METRICS",
-      [
-        [
-          "Reference views",
-          0
-        ],
-        [
-          "Reference likes",
-          0
-        ],
-        [
-          "Reference comments",
-          0
-        ],
-        [
-          "Reference shares",
-          null
-        ]
-      ]
-    ],
-    [
       "OFFICIAL PRODUCT CATALOG | SEPARATE SNAPSHOT",
       [
         [
@@ -419,15 +397,11 @@
       ]
     ]
   ],
-  "pending_reference_metrics": {
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-  },
+  "pending_reference_metrics": {},
   "rejected_synthetic_example_urls": [],
   "overall_kpi": {
-    "dated_records": 2,
-    "pending_leads": 33,
+    "dated_records": 1,
+    "pending_leads": 9,
     "metrics": {
       "views": 1,
       "likes": 0,
@@ -437,9 +411,9 @@
       "reposts": null
     },
     "metric_source_counts": {
-      "views": 2,
-      "likes": 2,
-      "comments": 2,
+      "views": 1,
+      "likes": 1,
+      "comments": 1,
       "shares": 0,
       "reactions": 0,
       "reposts": 0
@@ -447,8 +421,8 @@
     "sentiment": {
       "positive": 0,
       "negative": 0,
-      "neutral": 2,
-      "question": 0,
+      "neutral": 0,
+      "question": 1,
       "not_applicable": 0
     }
   },
@@ -497,8 +471,8 @@
       "YouTube",
       0,
       0,
-      2,
       0,
+      1,
       0
     ],
     [

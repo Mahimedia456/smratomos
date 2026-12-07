@@ -1,7 +1,7 @@
 {
   "report_date": "2026-12-07",
-  "generated_at_pkt": "2026-12-07 02:36 PKT",
-  "research_as_of_pkt": "2026-12-07 02:36 PKT",
+  "generated_at_pkt": "2026-12-07 05:10 PKT",
+  "research_as_of_pkt": "2026-12-07 05:10 PKT",
   "status": "PARTIAL DAY | original-source research remains time-limited until midnight PKT",
   "headline": "0 date-verified Atomos post/article finding(s) and 0 dated retail observation(s) on 2026-12-07. Earlier dates are excluded; inaccessible networks cannot be claimed fully monitored.",
   "today_findings": [],
@@ -168,6 +168,38 @@
       "comments": []
     },
     {
+      "title": "Lumix filmmaker describes Atomos UltraSync Blue for two external recorder timecode workflow",
+      "platform": "Reddit",
+      "url": "https://www.reddit.com/r/Lumix/comments/1x58125/s1rii_vs_s5iix_i_rented_the_monster_for_a/",
+      "author": "",
+      "published_date": "",
+      "date_evidence": "",
+      "summary": "Indexed search-result candidate mentioning the brand. Original social post text, author, date, media and metrics NOT verified.",
+      "sentiment": "Not applicable",
+      "priority": "Watch",
+      "status": "unverified",
+      "image_url": "",
+      "image_context": "",
+      "image_credit_url": "",
+      "product": "",
+      "details": "",
+      "source_excerpt": "",
+      "response_action": "Requires direct original page or approved platform API evidence.",
+      "impact": "",
+      "verification_note": "Search index only; original page inaccessible: HTTP 403. Not a verified 2026-12-07 post or Story.",
+      "reference_date": "2026-12-07",
+      "engagement_source": "",
+      "publisher": "",
+      "content_type": "",
+      "hashtags": [],
+      "mentioned_accounts": [],
+      "tagged_accounts": [],
+      "engagement": {},
+      "images": [],
+      "image_files": [],
+      "comments": []
+    },
+    {
       "title": "Best External Monitor for Canon EOS R5 Mark II",
       "platform": "Industry articles",
       "url": "https://www.cameraegg.org/camerareview/best-external-monitor-for-canon-eos-r5-mark-ii/",
@@ -200,9 +232,9 @@
       "comments": []
     },
     {
-      "title": "Lumix filmmaker describes Atomos UltraSync Blue for two external recorder timecode workflow",
+      "title": "AtomOS 11.08.01 Shinobi 7 II Ethernet camera control firmware update comment",
       "platform": "Reddit",
-      "url": "https://www.reddit.com/r/Lumix/comments/1x58125/s1rii_vs_s5iix_i_rented_the_monster_for_a/",
+      "url": "https://www.reddit.com/r/AtomosCommunity/comments/1wdc6e0/introducing_the_shinobi_7_ii_just_announced_at/",
       "author": "",
       "published_date": "",
       "date_evidence": "",
@@ -262,38 +294,6 @@
       "images": [],
       "image_files": [],
       "comments": []
-    },
-    {
-      "title": "AtomOS 11.08.01 Shinobi 7 II Ethernet camera control firmware update comment",
-      "platform": "Reddit",
-      "url": "https://www.reddit.com/r/AtomosCommunity/comments/1wdc6e0/introducing_the_shinobi_7_ii_just_announced_at/",
-      "author": "",
-      "published_date": "",
-      "date_evidence": "",
-      "summary": "Indexed search-result candidate mentioning the brand. Original social post text, author, date, media and metrics NOT verified.",
-      "sentiment": "Not applicable",
-      "priority": "Watch",
-      "status": "unverified",
-      "image_url": "",
-      "image_context": "",
-      "image_credit_url": "",
-      "product": "",
-      "details": "",
-      "source_excerpt": "",
-      "response_action": "Requires direct original page or approved platform API evidence.",
-      "impact": "",
-      "verification_note": "Search index only; original page inaccessible: HTTP 403. Not a verified 2026-12-07 post or Story.",
-      "reference_date": "2026-12-07",
-      "engagement_source": "",
-      "publisher": "",
-      "content_type": "",
-      "hashtags": [],
-      "mentioned_accounts": [],
-      "tagged_accounts": [],
-      "engagement": {},
-      "images": [],
-      "image_files": [],
-      "comments": []
     }
   ],
   "older_leads": [],
@@ -339,7 +339,7 @@
     },
     {
       "platform": "Industry articles",
-      "summary": "6 indexed query attempt(s), 6 index response(s), 9 original source fetch(es), 5 inaccessible; 0 exact-day source-verified mention(s). A blocked index or missing official API is not a negative search result.",
+      "summary": "6 indexed query attempt(s), 6 index response(s), 10 original source fetch(es), 6 inaccessible; 0 exact-day source-verified mention(s). A blocked index or missing official API is not a negative search result.",
       "checked": true
     },
     {
@@ -357,12 +357,12 @@
     "Camera forums: alternate public index HTTP 202",
     "Retailers: alternate public index HTTP 202",
     "Industry articles: alternate public index HTTP 202",
-    "GDELT free news response could not be parsed",
+    "GDELT free news index: HTTP 429",
     "Public indexes do not expose all posts and comments; private/login-only content is not collected.",
     "No result does not establish no brand activity on a platform.",
     "social research unavailable; API attempt guarded against repeat billing.",
     "community research unavailable; API attempt guarded against repeat billing.",
     "editorial research unavailable; API attempt guarded against repeat billing."
   ],
-  "methodology": "Python collector: 56 public search query attempts, 18 original-page attempts, 0 attributable image thumbnails; YouTube Data API when connected, no Reddit OAuth. New verified posts require original source dates and direct Atomos text."
+  "methodology": "Python collector: 56 public search query attempts, 19 original-page attempts, 0 attributable image thumbnails; YouTube Data API when connected, no Reddit OAuth. New verified posts require original source dates and direct Atomos text."
 }

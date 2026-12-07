@@ -6,14 +6,14 @@
         "group": "Facebook",
         "stage": "search-fallback",
         "query": "site:facebook.com \"Atomos\" 2026-12-07",
-        "relevant_index_candidates": 7,
+        "relevant_index_candidates": 5,
         "index": "DuckDuckGo HTML"
       },
       {
         "group": "Facebook",
         "stage": "search",
         "query": "site:facebook.com \"Atomos\" 2026-12-07",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -27,7 +27,7 @@
         "group": "LinkedIn",
         "stage": "search",
         "query": "site:linkedin.com/posts/ \"Atomos\" December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -55,63 +55,63 @@
         "group": "Camera forums",
         "stage": "search",
         "query": "\"Atomos\" camera forum compatibility December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Industry articles",
         "stage": "search",
         "query": "\"Atomos\" industry news 2026-12-07",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Retailers",
         "stage": "search",
         "query": "\"Atomos\" buy reseller inventory December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Facebook",
         "stage": "search",
         "query": "site:facebook.com \"Atomos\" support OR firmware OR update OR customer December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Instagram",
         "stage": "search",
         "query": "site:instagram.com \"Atomos\" tagged creator December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "LinkedIn",
         "stage": "search",
         "query": "site:linkedin.com \"Atomos\" product OR partnership OR event December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "X / Twitter",
         "stage": "search",
         "query": "site:x.com/status/ \"Atomos\" support OR review December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Reddit",
         "stage": "search",
         "query": "site:reddit.com/r/ \"Atomos\" review OR compatibility December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "YouTube",
         "stage": "search",
         "query": "site:youtube.com \"Atomos\" review OR tutorial December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -125,28 +125,28 @@
         "group": "Industry articles",
         "stage": "search",
         "query": "\"Atomos\" review or release or firmware December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Retailers",
         "stage": "search",
         "query": "site:bhphotovideo.com \"Atomos\" December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Facebook",
         "stage": "search",
         "query": "site:facebook.com/reel/ \"Atomos\" video production December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Instagram",
         "stage": "search",
         "query": "site:instagram.com/reel/ \"Atomos\" filmmaker December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -167,70 +167,70 @@
         "group": "Reddit",
         "stage": "search",
         "query": "site:reddit.com/r/ \"Atomos\" camera product problems December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "YouTube",
         "stage": "search",
         "query": "site:youtube.com \"Atomos\" live OR shorts OR first impressions December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Camera forums",
         "stage": "search",
         "query": "site:reddit.com/r/videography \"Atomos\" \"support\" December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Industry articles",
         "stage": "search",
         "query": "site:petapixel.com \"Atomos\" December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Retailers",
         "stage": "search",
         "query": "site:wexphotovideo.com \"Atomos\" December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Facebook",
         "stage": "search",
         "query": "site:facebook.com \"Shinobi II\" \"Atomos\" December 2026",
-        "results": 10,
+        "results": 7,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Instagram",
         "stage": "search",
         "query": "site:instagram.com/ \"Atomos\" \"camera\" December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "LinkedIn",
         "stage": "search",
         "query": "site:linkedin.com \"Atomos\" dealer OR trade show OR news 2026-12-07",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "X / Twitter",
         "stage": "search",
         "query": "site:twitter.com \"Atomos\" review mention December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Reddit",
         "stage": "search",
         "query": "site:reddit.com \"Atomos\" firmware OR problem OR recommendation December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -244,21 +244,21 @@
         "group": "Camera forums",
         "stage": "search",
         "query": "site:forum.blackmagicdesign.com \"Atomos\" December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Industry articles",
         "stage": "search",
         "query": "site:newsshooter.com \"Atomos\" December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Retailers",
         "stage": "search",
         "query": "site:proav.co.uk \"Atomos\" December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -272,7 +272,7 @@
         "group": "Instagram",
         "stage": "search",
         "query": "\"Atomos\" Instagram tagged posts 2026-12-07",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -286,7 +286,7 @@
         "group": "X / Twitter",
         "stage": "search",
         "query": "site:x.com/ \"Shinobi\" \"Atomos\" December 2026",
-        "results": 10,
+        "results": 7,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -300,42 +300,42 @@
         "group": "Camera forums",
         "stage": "search",
         "query": "site:dpreview.com/forums \"Atomos\" December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Industry articles",
         "stage": "search",
         "query": "site:cined.com \"Atomos\" December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Retailers",
         "stage": "search",
         "query": "site:galaxus.com \"Atomos\" December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Facebook",
         "stage": "search",
         "query": "site:facebook.com/groups/ \"Atomos\" \"firmware\" December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Instagram",
         "stage": "search",
         "query": "site:instagram.com/reel/ \"Atomos\" December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "LinkedIn",
         "stage": "search",
         "query": "site:linkedin.com/feed/update/ \"Atomos\" December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -349,42 +349,42 @@
         "group": "Camera forums",
         "stage": "search",
         "query": "site:reddit.com/r/cinematography \"Atomos\" December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Industry articles",
         "stage": "search",
         "query": "\"Atomos\" video production review article 2026-12-07",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Retailers",
         "stage": "search",
         "query": "site:bhphotovideo.com \"Atomos\" December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Facebook",
         "stage": "search",
         "query": "site:facebook.com/ \"Shinobi 7 II\" \"Atomos\" December 2026",
-        "results": 10,
+        "results": 7,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Instagram",
         "stage": "search",
         "query": "site:instagram.com/p/ \"Atomos\" December 2026",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "LinkedIn",
         "stage": "search",
         "query": "site:linkedin.com/posts/ \"Shinobi\" \"Atomos\" December 2026",
-        "results": 10,
+        "results": 7,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -400,6 +400,12 @@
         "query": "site:forum.blackmagicdesign.com \"Atomos\" 2026-12-07",
         "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
+      },
+      {
+        "stage": "free-news-search",
+        "provider": "GDELT",
+        "state": "HTTP 429",
+        "source_verified": false
       },
       {
         "stage": "source-fetch",
@@ -439,7 +445,7 @@
       {
         "stage": "source-fetch",
         "group": "Industry articles",
-        "url": "https://www.atomos.com/explore/ninja-series/",
+        "url": "https://www.atomos.com/shop/",
         "result": "HTTP 403",
         "final_url": null
       },
@@ -488,6 +494,20 @@
       {
         "stage": "source-fetch",
         "group": "Industry articles",
+        "url": "https://investors.atomos.com/",
+        "result": "HTTP 429",
+        "final_url": null
+      },
+      {
+        "stage": "source-fetch",
+        "group": "Reddit",
+        "url": "https://www.reddit.com/r/Lumix/comments/1x58125/s1rii_vs_s5iix_i_rented_the_monster_for_a/",
+        "result": "HTTP 403",
+        "final_url": null
+      },
+      {
+        "stage": "source-fetch",
+        "group": "Industry articles",
         "url": "https://www.cameraegg.org/camerareview/best-external-monitor-for-canon-eos-r5-mark-ii/",
         "result": "OK",
         "final_url": "https://www.cameraegg.org/camerareview/best-external-monitor-for-canon-eos-r5-mark-ii/"
@@ -502,7 +522,7 @@
       {
         "stage": "source-fetch",
         "group": "Reddit",
-        "url": "https://www.reddit.com/r/Lumix/comments/1x58125/s1rii_vs_s5iix_i_rented_the_monster_for_a/",
+        "url": "https://www.reddit.com/r/AtomosCommunity/comments/1wdc6e0/introducing_the_shinobi_7_ii_just_announced_at/",
         "result": "HTTP 403",
         "final_url": null
       },
@@ -519,13 +539,6 @@
         "url": "https://larryjordan.com/articles/latest-news-from-nab-ny-2026-for-media-creators/",
         "source_date": "",
         "title": "Latest News from NAB-NY 2026 for Media Creators"
-      },
-      {
-        "stage": "source-fetch",
-        "group": "Reddit",
-        "url": "https://www.reddit.com/r/AtomosCommunity/comments/1wdc6e0/introducing_the_shinobi_7_ii_just_announced_at/",
-        "result": "HTTP 403",
-        "final_url": null
       },
       {
         "stage": "source-fetch",
@@ -558,48 +571,48 @@
     ],
     "counts": {
       "YouTube.api_searches": 1,
-      "Facebook.wrong_source_domain": 46,
+      "Facebook.wrong_source_domain": 49,
       "Facebook.successful_queries": 7,
       "Facebook.brave_not_configured": 7,
       "Facebook.fallback_attempts": 1,
-      "Facebook.irrelevant_index_hits": 7,
-      "Facebook.fallback_candidates": 7,
+      "Facebook.irrelevant_index_hits": 5,
+      "Facebook.fallback_candidates": 5,
       "Facebook.queries": 7,
-      "Instagram.wrong_source_domain": 28,
+      "Instagram.wrong_source_domain": 40,
       "Instagram.successful_queries": 7,
       "Instagram.brave_not_configured": 7,
       "Instagram.fallback_attempts": 1,
       "Instagram.queries": 7,
-      "LinkedIn.wrong_source_domain": 46,
+      "LinkedIn.wrong_source_domain": 52,
       "LinkedIn.successful_queries": 7,
       "LinkedIn.brave_not_configured": 7,
       "LinkedIn.fallback_attempts": 1,
       "LinkedIn.queries": 7,
-      "X / Twitter.wrong_source_domain": 56,
+      "X / Twitter.wrong_source_domain": 57,
       "X / Twitter.successful_queries": 7,
       "X / Twitter.brave_not_configured": 7,
       "X / Twitter.fallback_attempts": 1,
       "X / Twitter.queries": 7,
-      "Reddit.wrong_source_domain": 29,
+      "Reddit.wrong_source_domain": 35,
       "Reddit.successful_queries": 5,
       "Reddit.brave_not_configured": 5,
       "Reddit.fallback_attempts": 1,
       "Reddit.queries": 5,
-      "YouTube.wrong_source_domain": 26,
+      "YouTube.wrong_source_domain": 30,
       "YouTube.successful_queries": 4,
       "YouTube.brave_not_configured": 4,
       "YouTube.fallback_attempts": 1,
       "YouTube.queries": 4,
-      "Camera forums.wrong_source_domain": 39,
+      "Camera forums.wrong_source_domain": 50,
       "Camera forums.successful_queries": 7,
       "Camera forums.brave_not_configured": 7,
       "Camera forums.fallback_attempts": 1,
       "Camera forums.queries": 7,
-      "Industry articles.candidates": 9,
-      "Industry articles.irrelevant_index_hits": 21,
+      "Industry articles.candidates": 10,
+      "Industry articles.irrelevant_index_hits": 33,
       "Industry articles.successful_queries": 6,
       "Industry articles.queries": 6,
-      "Retailers.wrong_source_domain": 18,
+      "Retailers.wrong_source_domain": 30,
       "Retailers.successful_queries": 6,
       "Retailers.brave_not_configured": 6,
       "Retailers.fallback_attempts": 1,
@@ -614,12 +627,12 @@
       "Reddit.index_only_leads": 7,
       "YouTube.source_attempts": 2,
       "YouTube.no_brand_original": 2,
-      "Industry articles.source_attempts": 9,
-      "Industry articles.fetch_failed": 5,
+      "Industry articles.source_attempts": 10,
+      "Industry articles.fetch_failed": 6,
       "Industry articles.not_dated_today": 4
     },
     "search_queries": 56,
-    "original_pages_attempted": 18,
+    "original_pages_attempted": 19,
     "cached_images": 0,
     "undated_brand_sources": 9,
     "previous_five_day_brand_sources": 0

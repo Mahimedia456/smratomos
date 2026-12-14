@@ -4,13 +4,6 @@
     "data": [
       {
         "group": "Facebook",
-        "stage": "search-fallback",
-        "query": "site:facebook.com \"Atomos\" 2026-12-14",
-        "relevant_index_candidates": 7,
-        "index": "DuckDuckGo HTML"
-      },
-      {
-        "group": "Facebook",
         "stage": "search",
         "query": "site:facebook.com \"Atomos\" 2026-12-14",
         "results": 10,
@@ -36,13 +29,6 @@
         "query": "site:linkedin.com/posts/ \"Atomos\" December 2026",
         "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
-      },
-      {
-        "group": "X / Twitter",
-        "stage": "search-fallback",
-        "query": "site:x.com \"Atomos\" 2026-12-14",
-        "relevant_index_candidates": 4,
-        "index": "DuckDuckGo HTML"
       },
       {
         "group": "X / Twitter",
@@ -418,7 +404,8 @@
       {
         "stage": "free-news-search",
         "provider": "GDELT",
-        "state": "HTTP 429",
+        "returned": 0,
+        "candidates": 0,
         "source_verified": false
       },
       {
@@ -599,13 +586,9 @@
     ],
     "counts": {
       "YouTube.api_searches": 1,
-      "Facebook.wrong_source_domain": 55,
-      "Facebook.successful_queries": 7,
-      "Facebook.brave_not_configured": 7,
-      "Facebook.fallback_attempts": 1,
       "Facebook.candidates": 2,
-      "Facebook.irrelevant_index_hits": 5,
-      "Facebook.fallback_candidates": 7,
+      "Facebook.irrelevant_index_hits": 8,
+      "Facebook.successful_queries": 7,
       "Facebook.queries": 7,
       "Instagram.wrong_source_domain": 56,
       "Instagram.successful_queries": 7,
@@ -622,8 +605,6 @@
       "X / Twitter.successful_queries": 7,
       "X / Twitter.brave_not_configured": 7,
       "X / Twitter.fallback_attempts": 1,
-      "X / Twitter.irrelevant_index_hits": 4,
-      "X / Twitter.fallback_candidates": 4,
       "X / Twitter.queries": 7,
       "Reddit.wrong_source_domain": 31,
       "Reddit.successful_queries": 5,
@@ -650,8 +631,12 @@
       "Retailers.brave_not_configured": 6,
       "Retailers.fallback_attempts": 1,
       "Retailers.queries": 6,
+      "Facebook.wrong_source_domain": 45,
+      "Facebook.brave_not_configured": 6,
+      "Facebook.fallback_attempts": 1,
       "Industry articles.brave_not_configured": 5,
       "Industry articles.fallback_attempts": 1,
+      "Industry articles.gdelt_queries": 1,
       "Reddit.candidates": 7,
       "YouTube.candidates": 2,
       "Reddit.irrelevant_index_hits": 1,

@@ -1,11 +1,11 @@
 {
   "period": "weekly",
-  "start": "2026-12-08",
-  "end": "2026-12-14",
-  "path": "reports/2026/12/Atomos-Social-Monitoring-Weekly-2026-12-08_to_2026-12-14.pdf",
+  "start": "2026-12-15",
+  "end": "2026-12-21",
+  "path": "reports/2026/12/Atomos-Social-Monitoring-Weekly-2026-12-15_to_2026-12-21.pdf",
   "snapshots": 7,
   "archived_findings": 0,
-  "dated_findings": 0,
+  "dated_findings": 6,
   "unverified_leads": 9,
   "platform_counts": {
     "Facebook": 0,
@@ -13,14 +13,27 @@
     "X / Twitter": 0,
     "LinkedIn": 0,
     "Reddit": 0,
-    "YouTube": 0,
+    "YouTube": 6,
     "Camera Forums": 0,
     "Google / News / Articles": 0,
     "Retailers": 0
   },
-  "sentiment_counts": {},
-  "observed_product_labels": {},
-  "record_type_counts": {},
+  "sentiment_counts": {
+    "Question": 2,
+    "Neutral": 4
+  },
+  "observed_product_labels": {
+    "Atomos Ninja V/Ninja 5 + Sunhood - aus Aluminium - schwarz https://www": 1,
+    "Atomos Ninja V": 1,
+    "atomos-ninja-v-review-the-ultimate-armor-for-your-field-monitor/": 1,
+    "Atomos Ninja / V / V+ /Ultra\u00e2\u20ac\u201c CMA2209B https://www": 1,
+    "Atomos Ninja V/V+/Shinobi/Ninja/Ultra/Zato Connect- JT-A02B | HDMI Cable Clam": 1,
+    "atomos-ninja-v-series-review-the-essential-armor-for-your-field-monitor": 1
+  },
+  "record_type_counts": {
+    "video": 4,
+    "comment": 2
+  },
   "platform_discovery_leads": {
     "Facebook": 0,
     "Instagram": 0,
@@ -32,12 +45,12 @@
     "Google / News / Articles": 6,
     "Retailers": 0
   },
-  "unique_social_url_groups": 0,
-  "linked_reply_excerpts": 0,
+  "unique_social_url_groups": 4,
+  "linked_reply_excerpts": 4,
   "daily_coverage_percent": 100.0,
   "source_media": {
-    "embedded_verified": 0,
-    "linked_verified": 0,
+    "embedded_verified": 6,
+    "linked_verified": 6,
     "embedded_leads": 0,
     "linked_leads": 5,
     "missing_media_verified": 0
@@ -113,14 +126,14 @@
     [
       "YouTube",
       0,
+      4,
       0,
       0,
-      0,
-      0,
-      0,
-      "N/A",
-      "N/A",
-      "N/A"
+      2,
+      4,
+      "2",
+      "0",
+      "4"
     ],
     [
       "Camera Forums",
@@ -207,11 +220,11 @@
     ],
     [
       "YouTube",
+      6,
       0,
-      0,
-      0,
-      0,
-      0,
+      6,
+      6,
+      6,
       0
     ],
     [
@@ -248,7 +261,7 @@
       [
         [
           "Dated sources",
-          0
+          6
         ],
         [
           "Pending leads",
@@ -256,7 +269,7 @@
         ],
         [
           "Unique source URLs",
-          8
+          14
         ],
         [
           "Days captured",
@@ -269,15 +282,15 @@
       [
         [
           "Views",
-          null
+          2
         ],
         [
           "Likes",
-          null
+          0
         ],
         [
           "Comments",
-          null
+          4
         ],
         [
           "Shares",
@@ -298,11 +311,11 @@
         ],
         [
           "Neutral",
-          0
+          4
         ],
         [
           "Questions",
-          0
+          2
         ]
       ]
     ],
@@ -315,7 +328,7 @@
         ],
         [
           "Videos",
-          0
+          4
         ],
         [
           "Reels",
@@ -340,11 +353,11 @@
         ],
         [
           "Linked replies",
-          0
+          4
         ],
         [
           "Cached images",
-          0
+          6
         ]
       ]
     ],
@@ -361,7 +374,7 @@
         ],
         [
           "Comment findings",
-          0
+          2
         ],
         [
           "Not classified",
@@ -394,20 +407,20 @@
   "pending_reference_metrics": {},
   "rejected_synthetic_example_urls": [],
   "overall_kpi": {
-    "dated_records": 0,
+    "dated_records": 6,
     "pending_leads": 9,
     "metrics": {
-      "views": null,
-      "likes": null,
-      "comments": null,
+      "views": 2,
+      "likes": 0,
+      "comments": 4,
       "shares": null,
       "reactions": null,
       "reposts": null
     },
     "metric_source_counts": {
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "views": 4,
+      "likes": 6,
+      "comments": 4,
       "shares": 0,
       "reactions": 0,
       "reposts": 0
@@ -415,8 +428,8 @@
     "sentiment": {
       "positive": 0,
       "negative": 0,
-      "neutral": 0,
-      "question": 0,
+      "neutral": 4,
+      "question": 2,
       "not_applicable": 0
     }
   },
@@ -465,8 +478,8 @@
       "YouTube",
       0,
       0,
-      0,
-      0,
+      4,
+      2,
       0
     ],
     [

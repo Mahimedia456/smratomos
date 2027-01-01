@@ -1,26 +1,42 @@
 {
   "period": "monthly",
   "start": "2026-12-01",
-  "end": "2026-12-01",
-  "path": "reports/2026/12/Atomos-Social-Monitoring-Monthly-2026-12-01_to_2026-12-01.pdf",
-  "snapshots": 1,
+  "end": "2026-12-31",
+  "path": "reports/2026/12/Atomos-Social-Monitoring-Monthly-2026-12-01_to_2026-12-31.pdf",
+  "snapshots": 30,
   "archived_findings": 0,
-  "dated_findings": 0,
-  "unverified_leads": 4,
+  "dated_findings": 9,
+  "unverified_leads": 9,
   "platform_counts": {
     "Facebook": 0,
     "Instagram": 0,
     "X / Twitter": 0,
     "LinkedIn": 0,
     "Reddit": 0,
-    "YouTube": 0,
+    "YouTube": 9,
     "Camera Forums": 0,
     "Google / News / Articles": 0,
     "Retailers": 0
   },
-  "sentiment_counts": {},
-  "observed_product_labels": {},
-  "record_type_counts": {},
+  "sentiment_counts": {
+    "Question": 5,
+    "Neutral": 4
+  },
+  "observed_product_labels": {
+    "Atomos AtomX Cast HDMI Switching & Streaming Modul f\u00fcr Ninja Monitore \"": 1,
+    "Atomos Monitor Rental | Ninja Ultra & Shogun Ultra | Shoot In China Loo": 1,
+    "Atomos Ninja V/Ninja 5 + Sunhood - aus Aluminium - schwarz https://www": 1,
+    "Atomos Ninja V": 1,
+    "atomos-ninja-v-review-the-ultimate-armor-for-your-field-monitor/": 1,
+    "Atomos Ninja / V / V+ /Ultra\u00e2\u20ac\u201c CMA2209B https://www": 1,
+    "Atomos Ninja V/V+/Shinobi/Ninja/Ultra/Zato Connect- JT-A02B | HDMI Cable Clam": 1,
+    "atomos-ninja-v-series-review-the-essential-armor-for-your-field-monitor": 1,
+    "Atomos Shinobi II 5": 1
+  },
+  "record_type_counts": {
+    "video": 7,
+    "comment": 2
+  },
   "platform_discovery_leads": {
     "Facebook": 0,
     "Instagram": 0,
@@ -29,17 +45,17 @@
     "Reddit": 0,
     "YouTube": 0,
     "Camera Forums": 0,
-    "Google / News / Articles": 1,
+    "Google / News / Articles": 6,
     "Retailers": 0
   },
-  "unique_social_url_groups": 0,
-  "linked_reply_excerpts": 0,
-  "daily_coverage_percent": 100.0,
+  "unique_social_url_groups": 7,
+  "linked_reply_excerpts": 4,
+  "daily_coverage_percent": 96.8,
   "source_media": {
-    "embedded_verified": 0,
-    "linked_verified": 0,
+    "embedded_verified": 9,
+    "linked_verified": 9,
     "embedded_leads": 0,
-    "linked_leads": 0,
+    "linked_leads": 5,
     "missing_media_verified": 0
   },
   "retail_observations_count": 0,
@@ -113,14 +129,14 @@
     [
       "YouTube",
       0,
+      7,
       0,
       0,
-      0,
-      0,
-      0,
-      "N/A",
-      "N/A",
-      "N/A"
+      2,
+      4,
+      "5",
+      "0",
+      "4"
     ],
     [
       "Camera Forums",
@@ -207,11 +223,11 @@
     ],
     [
       "YouTube",
+      9,
       0,
-      0,
-      0,
-      0,
-      0,
+      9,
+      9,
+      9,
       0
     ],
     [
@@ -226,8 +242,8 @@
     [
       "Google / News / Articles",
       0,
-      1,
-      1,
+      6,
+      6,
       0,
       0,
       0
@@ -248,19 +264,19 @@
       [
         [
           "Dated sources",
-          0
+          9
         ],
         [
           "Pending leads",
-          4
+          9
         ],
         [
           "Unique source URLs",
-          3
+          17
         ],
         [
           "Days captured",
-          "1/1"
+          "30/31"
         ]
       ]
     ],
@@ -269,15 +285,15 @@
       [
         [
           "Views",
-          null
+          5
         ],
         [
           "Likes",
-          null
+          0
         ],
         [
           "Comments",
-          null
+          4
         ],
         [
           "Shares",
@@ -298,11 +314,11 @@
         ],
         [
           "Neutral",
-          0
+          4
         ],
         [
           "Questions",
-          0
+          5
         ]
       ]
     ],
@@ -315,7 +331,7 @@
         ],
         [
           "Videos",
-          0
+          7
         ],
         [
           "Reels",
@@ -340,11 +356,11 @@
         ],
         [
           "Linked replies",
-          0
+          4
         ],
         [
           "Cached images",
-          0
+          9
         ]
       ]
     ],
@@ -361,7 +377,7 @@
         ],
         [
           "Comment findings",
-          0
+          2
         ],
         [
           "Not classified",
@@ -394,20 +410,20 @@
   "pending_reference_metrics": {},
   "rejected_synthetic_example_urls": [],
   "overall_kpi": {
-    "dated_records": 0,
-    "pending_leads": 4,
+    "dated_records": 9,
+    "pending_leads": 9,
     "metrics": {
-      "views": null,
-      "likes": null,
-      "comments": null,
+      "views": 5,
+      "likes": 0,
+      "comments": 4,
       "shares": null,
       "reactions": null,
       "reposts": null
     },
     "metric_source_counts": {
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "views": 7,
+      "likes": 9,
+      "comments": 7,
       "shares": 0,
       "reactions": 0,
       "reposts": 0
@@ -415,8 +431,8 @@
     "sentiment": {
       "positive": 0,
       "negative": 0,
-      "neutral": 0,
-      "question": 0,
+      "neutral": 4,
+      "question": 5,
       "not_applicable": 0
     }
   },
@@ -465,8 +481,8 @@
       "YouTube",
       0,
       0,
-      0,
-      0,
+      4,
+      5,
       0
     ],
     [

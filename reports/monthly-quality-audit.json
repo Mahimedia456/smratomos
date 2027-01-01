@@ -1,13 +1,13 @@
 {
   "period": "monthly",
-  "report": "reports/2026/12/Atomos-Social-Monitoring-Monthly-2026-12-01_to_2026-12-01.pdf",
-  "pages": 5,
-  "pdf_bytes": 57873,
-  "expected_dated_records": 0,
-  "expected_leads": 4,
-  "original_source_links_in_pdf": 8,
-  "embedded_pdf_image_xobjects": 0,
-  "images_reported_in_manifest": 0,
+  "report": "reports/2026/12/Atomos-Social-Monitoring-Monthly-2026-12-01_to_2026-12-31.pdf",
+  "pages": 12,
+  "pdf_bytes": 234172,
+  "expected_dated_records": 9,
+  "expected_leads": 9,
+  "original_source_links_in_pdf": 72,
+  "embedded_pdf_image_xobjects": 9,
+  "images_reported_in_manifest": 9,
   "required_sections_checked": [
     "EXECUTIVE KPI DASHBOARD",
     "OVERALL SENTIMENT",
@@ -27,5 +27,5 @@
   "missing_sections": [],
   "synthetic_placeholder_urls_found": false,
   "no_page_cap": true,
-  "source_dated_coverage_percent": 100.0
+  "source_dated_coverage_percent": 96.8
 }
